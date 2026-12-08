@@ -2,10 +2,11 @@
 
 .div {
     background-color: white;
-    border-radius: 15px;
+    border-radius: 0px 0px 15px 15px;
     margin: 50px;
     text-align: center;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-top: 0px;
 }
 
 img {
@@ -63,14 +64,44 @@ button {
     padding-top: 20px;
     padding-bottom: 20px;
 }
-.span{
-    color:#3281F4;
+
+.span {
+    color: #3281F4;
 }
-.header{
-    padding:1px;
+
+.header {
+    padding: 1px;
     background-color: #3281F4;
     border-radius: 15px 15px 0px 0px;
+    margin: 50px 50px 0px 50px;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }
-.profilep{
+
+.profilep {
     color: white;
 }
+button:hover{
+    background-color: white;
+    color: #3281F4;
+    border: solid 1px #3281F4;
+}
+.likes:hover{
+    color: purple;
+}
+.views:hover{
+    color: purple;
+}
+.postt:hover{
+    color: purple;
+}
+footer{
+    background-color: #D9E8EC;
+    display: flex;
+    flex-wrap: wrap;
+}
+footer p {
+    font-size: 14px;
+    font-weight: 400;
+}
+
