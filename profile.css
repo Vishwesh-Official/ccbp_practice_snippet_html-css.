@@ -13,10 +13,18 @@ img {
     width: 150px;
     height: 150px;
     border-radius: 100%;
-    margin-top: 45px;
+    margin-top: 20px;
     border: solid 8px white;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
     outline: solid 1px lightgrey;
+    margin-right: 240px;
+}
+
+.imgbox {
+    background-image: linear-gradient(to right, orange, yellow);
+    background-size: 100% 70%;
+    background-repeat: no-repeat;
+
 }
 
 h1 {
@@ -81,27 +89,32 @@ button {
 .profilep {
     color: white;
 }
-button:hover{
+
+button:hover {
     background-color: white;
     color: #3281F4;
     border: solid 1px #3281F4;
 }
-.likes:hover{
+
+.likes:hover {
     color: purple;
 }
-.views:hover{
+
+.views:hover {
     color: purple;
 }
-.postt:hover{
+
+.postt:hover {
     color: purple;
 }
-footer{
+
+footer {
     background-color: #D9E8EC;
     display: flex;
     flex-wrap: wrap;
 }
+
 footer p {
     font-size: 14px;
     font-weight: 400;
 }
-
