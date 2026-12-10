@@ -7,6 +7,9 @@
     text-align: center;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
     margin-top: 0px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0sncye-7rJZ39ee8T7hjra3XGZa01ElGkMIXVjXmF8Q&s=10");
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 img {
